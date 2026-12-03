@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050914" />
+    <meta name="description" content="Burman Presents — an independent archive for sound, moving image, and official playlists." />
+    <title>Burman Presents — Sound in Motion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand-lockup" href="/" aria-label="Burman Presents home">
+        <span class="brand-mark">BP</span>
+        <span class="brand-name">Burman <i>Presents</i></span>
+      </a>
+      <div class="header-status" aria-label="Studio status">
+        <span class="status-dot"></span>
+        <span>Broadcasting in stereo</span>
+      </div>
+      <a class="header-link" href="#libraries">Enter archive <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-lens lens-one" aria-hidden="true"></div>
+        <div class="hero-lens lens-two" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Signal / 001 · Independent culture archive</p>
+          <h1>Sound <span>in</span><br /><em>motion.</em></h1>
+          <p class="hero-intro">A living room for original music, moving images, and the moments that connect them.</p>
+          <button class="text-button" type="button" data-scroll="#libraries">
+            <span class="button-ring" aria-hidden="true"></span>
+            Explore the collection <span aria-hidden="true">↘</span>
+          </button>
+        </div>
+        <div class="hero-side-note" aria-hidden="true">
+          <div class="side-note-label">Current frequency</div>
+          <div class="equalizer equalizer-large" data-equalizer="large">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="side-note-meta"><span>stereo</span><span>∞</span><span>live</span></div>
+        </div>
+
+        <figure class="brand-banner-wrap">
+          <div class="banner-orbit orbit-left" aria-hidden="true"></div>
+          <img class="brand-banner" src="/brand-banner.jpg" alt="Burman Presents wordmark" />
+          <div class="banner-caption"><span>BP—01</span><span>Made for headphones</span></div>
+        </figure>
+        <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue-line"></span> Scroll to tune in</div>
+      </section>
+
+      <section class="library-section" id="libraries">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Three doors / one frequency</p>
+            <h2>Choose your<br /><span>way in.</span></h2>
+          </div>
+          <p class="section-description">Every room has its own rhythm. Step inside, turn the volume up, and stay a while.</p>
+        </div>
+
+        <div class="library-grid">
+          <a class="library-card card-audio reveal" href="audio-library.html" data-destination="audio" aria-label="Open Audio Library">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-topline"><span class="card-index">01 / 03</span><span class="card-type">listen</span></div>
+            <div class="card-icon icon-music" aria-hidden="true">
+              <svg viewBox="0 0 72 72" role="img"><path d="M47 13v35.1a9.6 9.6 0 1 1-4-7.8V23.5l-24 6.2v24.2a9.6 9.6 0 1 1-4-7.8V22.2L47 13Z"/><path class="icon-detail" d="M50 11h9M50 17h5"/></svg>
+            </div>
+            <div class="card-content"><h3>Audio<br /><i>Library</i></h3><p>Original songs, demos, and deep cuts for late nights.</p></div>
+            <div class="card-footer"><span>Open the listening room</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          </a>
+
+          <a class="library-card card-visuals reveal" href="visuals-library.html" data-destination="visuals" aria-label="Open Visuals Library">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-topline"><span class="card-index">02 / 03</span><span class="card-type">watch</span></div>
+            <div class="card-icon icon-video" aria-hidden="true">
+              <svg viewBox="0 0 72 72" role="img"><rect x="9" y="18" width="54" height="36" rx="6"/><path d="m30 27 16 9-16 9V27Z"/><path class="icon-detail" d="M15 12h13M44 12h13"/></svg>
+            </div>
+            <div class="card-content"><h3>Visuals<br /><i>Library</i></h3><p>Films, fragments, and moving pictures in full color.</p></div>
+            <div class="card-footer"><span>Open the visual archive</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          </a>
+
+          <a class="library-card card-spotify reveal" href="spotify-playlist.html" data-destination="spotify" aria-label="Open official Spotify playlist">
+            <div class="card-glow" aria-hidden="true"></div>
+            <div class="card-topline"><span class="card-index">03 / 03</span><span class="card-type">stream</span></div>
+            <div class="card-icon icon-spotify" aria-hidden="true">
+              <svg viewBox="0 0 72 72" role="img"><circle cx="36" cy="36" r="27"/><path d="M22 29.5c9.5-2.5 20.4-1.8 28.4 2"/><path d="M24 36.5c8-1.8 17.1-1.2 24 1.5"/><path d="M26.5 43.5c6-1.2 12.8-.6 18 1.2"/></svg>
+            </div>
+            <div class="card-content"><h3>Go <span>Spotify</span><br /><i>official playlist</i></h3><p>Press play on the tracks shaping the Burman universe.</p></div>
+            <div class="card-footer"><span>Open Spotify frequency</span><span class="card-arrow" aria-hidden="true">↗</span></div>
+          </a>
+        </div>
+      </section>
+
+      <section class="gift-section reveal" aria-label="A gift from Burman Presents">
+        <div class="gift-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Wrapped in sound</p><h2>A little <span>something</span><br />for your next listen.</h2><p>Stay curious. The best things are often hidden in the B-side.</p></div>
+        <button class="gift-button" type="button" aria-label="Open a little gift" data-gift>
+          <span class="gift-spark spark-a" aria-hidden="true">✦</span><span class="gift-spark spark-b" aria-hidden="true">✧</span>
+          <span class="gift-box"><span class="gift-lid"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span></span>
+          <span class="gift-button-label">tap to open</span>
+        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-mark">BP<span>✦</span></div>
+      <p>A subsidiary of Burman &amp; Burman’s Co.</p>
+      <p class="footer-meta">© 2026 Burman Presents <span>·</span> All signals reserved</p>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
